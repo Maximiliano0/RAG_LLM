@@ -1,0 +1,47 @@
+# =============================================
+# .gitignore - RAG LLM Project
+# =============================================
+
+# --- Bases de datos ---
+*.db
+*.sqlite3
+
+# --- ChromaDB (vector store) ---
+chroma_db/
+
+# --- Datos de Google Drive (montaje Colab) ---
+content/
+
+# --- Documentos originales y procesados (pesados) ---
+greenpeace/docs/
+greenpeace/mds/
+greenpeace/chunks/
+
+# --- Archivos de entorno y credenciales ---
+.env
+.env.*
+*.pem
+*.key
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# --- Jupyter Notebook checkpoints ---
+.ipynb_checkpoints/
+
+# --- OS ---
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# --- IDE ---
+.vscode/
+.idea/
+*.swp
+*.swo

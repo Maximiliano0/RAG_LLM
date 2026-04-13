@@ -1,0 +1,11 @@
+- JSON: metrics_2025-11-09_rueto_logico
+- Fragmentación: MD -> Recursiva por Caracteres, eliminando cosas del MD (chunk_size=200, overlap=20)
+- Retrieval: (MMR, Lambda=1.0, k=3, fetch_k=10), sin filtrado
+- Ruteo:  Lógico + Semántico, generado por categorías con gemini 2.5 Flash. Temperatura=1
+- Transformación de Queries: Nada
+- Hiperparámetros: k = 3, fetch_k=10
+- Metricas: 
+-- Correctitud: 76.0%
+-- Relevancia: 61.33%
+-- Fundamentación: 61.33%
+-- Relevancia de la Recuperación: 92.0%
